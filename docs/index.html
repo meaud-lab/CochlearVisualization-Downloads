@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cochlear Visualization · Mac download</title>
-<meta name="description" content="Download Cochlear Visualization for Mac with Apple silicon. Explore saved cochlear simulations with the Meaud Research Group's MATLAB application.">
+<title>Cochlear Visualization · MATLAB app</title>
+<meta name="description" content="Download Cochlear Visualization for MATLAB R2025a or later. Explore saved cochlear simulations with the Meaud Research Group's MATLAB application.">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:light;--navy:#051e39;--blue:#314d6c;--gold:#ab8750;--rule:#d8e1e9}
@@ -13,27 +13,27 @@ header{margin:auto;max-width:1180px;padding:26px 5%;display:flex;align-items:cen
 header img{width:168px;margin-left:-11px;height:auto}
 header strong{display:block;color:var(--navy);font-size:19px;letter-spacing:-.025em}
 header div{padding-left:24px;border-left:1px solid var(--gold);line-height:1.45;color:var(--blue);font-size:14px}
-main{width:min(664px,90%);margin:clamp(42px,8vh,94px) auto 60px;text-align:center}
+main{width:min(664px,90%);margin:clamp(30px,5vh,74px) auto 32px;text-align:center}
 .eyebrow{margin:0 0 12px;color:#79571d;font-size:13px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
 h1{font-size:clamp(32px,6.6vw,57px);font-weight:700;line-height:1.1;letter-spacing:-.048em;margin:0}
 .intro{max-width:485px;margin:17px auto 28px;color:var(--blue);font-size:clamp(17px,2.4vw,20px);line-height:1.45}
 a{color:inherit;text-underline-offset:.2em}
-a:focus-visible,summary:focus-visible{outline:3px solid #b39051;outline-offset:5px}
+a:focus-visible,button:focus-visible{outline:3px solid #b39051;outline-offset:5px}
 .download{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:16px 31px;border-radius:10px;font-size:19px;font-weight:600;background:var(--navy);color:white;text-decoration:none}
 .download:hover{background:#123d68}
 .download svg{stroke:#f3d392;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .meta{margin:12px auto 28px;font-size:14px;font-weight:500;color:var(--blue)}
-aside,details{width:min(100%,570px);margin:auto;text-align:left;font-size:15px}
-aside{padding:14px 18px;border-left:3px solid var(--gold);background:#faf7f0;line-height:1.55}
-aside strong{display:block;margin-bottom:3px}
-details{margin-top:20px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-summary{font-size:16px;padding:14px 1px;cursor:pointer;font-weight:600}
-ol{padding-left:25px;margin:0 0 14px}li{margin:6px 0}
-details{overflow-wrap:anywhere}details p{margin:0 0 18px;color:var(--blue)}
-.hash{font-size:14px;color:var(--blue);display:inline-block;margin-top:22px}
+section{width:min(100%,555px);margin:0 auto;text-align:left;border-top:1px solid var(--rule);padding:19px 0 16px;border-bottom:1px solid var(--rule)}
+h2{font-size:19px;margin:0 0 9px;letter-spacing:-.02em}
+ol{padding-left:22px;margin:0}
+li{padding-left:4px;margin:6px 0;overflow-wrap:anywhere}
+li::marker{font-weight:bold;color:#845d23}
+section p{font-size:15px;margin:13px 0 0;color:var(--blue)}
+.platform{font-size:14px;color:var(--blue);margin:18px auto 0}
+.hash{font-size:14px;color:var(--blue);display:inline-block;margin-top:12px}
 @media(max-width:620px){
 header{padding:18px 5%;gap:13px}header img{width:112px;margin-left:-7px}header div{padding-left:14px}header strong{font-size:16px;line-height:1.25}header span{display:none}
-main{margin-top:38px}.intro{font-size:17px;margin:16px auto 25px}.download{width:100%;font-size:18px;padding:15px 10px}.meta{font-size:13px;margin:11px 0 23px}aside{padding:12px 14px}
+main{margin-top:38px}.intro{font-size:17px;margin:16px auto 25px}.download{width:100%;font-size:18px;padding:15px 10px}.meta{font-size:13px;margin:11px 0 23px}section{font-size:15px}section p{font-size:14px}.platform{font-size:13px}
 }
 </style>
 </head>
@@ -45,20 +45,20 @@ main{margin-top:38px}.intro{font-size:17px;margin:16px auto 25px}.download{width
 <main>
 <p class="eyebrow">Version 2.0.1</p>
 <h1>Cochlear Visualization</h1>
-<p class="intro">Explore how structures in the cochlea move in response to sound using saved Gerbil36 and Gerbil37 simulations.</p>
-<a class="download" href="https://github.com/meaud-lab/CochlearVisualization-Downloads/releases/download/v2.0.1/CochlearVisualization-macOS-Apple-Silicon.zip"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
-<p class="meta">Apple silicon only &nbsp;·&nbsp; ZIP, 1.1 MB &nbsp;·&nbsp; No MATLAB license required</p>
-<aside><strong>Before you install</strong>Apple has not notarized this test build. It failed the macOS Gatekeeper check, so your Mac may block installation. Follow your organization’s security policy.</aside>
-<details>
-<summary>Installation and simulation files</summary>
+<p class="intro">Explore cochlear motion using saved Gerbil36 and Gerbil37 simulations.</p>
+<a class="download" href="https://github.com/meaud-lab/CochlearVisualization-Downloads/releases/download/v2.0.1/CochlearVisualization.mltbx"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download MATLAB app</a>
+<p class="meta">Requires MATLAB R2025a or later &nbsp;·&nbsp; 0.98 MB</p>
+<section aria-labelledby="install">
+<h2 id="install">Install in MATLAB</h2>
 <ol>
-<li>On a Mac with an M-series chip, extract the ZIP and open <b>CochlearVisualization_Installer.app</b>.</li>
-<li>Connect to the internet and follow the prompts to install the required MATLAB Runtime R2025a components.</li>
-<li>Open <b>CochlearVisualization.app</b>. Select <b>New project</b>, then <b>Browse</b> for your simulation MAT file and choose <b>Update</b>.</li>
+<li>Open <b>CochlearVisualization.mltbx</b> in MATLAB and select <b>Install</b>.</li>
+<li>In the <b>Apps</b> tab, choose <b>CochlearVisualization</b>.</li>
+<li>Select <b>New project</b>, browse for a compatible simulation MAT file and choose <b>Update</b>.</li>
 </ol>
-<p>The geometry routines are included. Simulation files are supplied separately.</p>
-</details>
-<a class="hash" href="https://github.com/meaud-lab/CochlearVisualization-Downloads/releases/download/v2.0.1/CochlearVisualization-macOS-Apple-Silicon.zip.sha256">Download SHA-256 checksum</a>
+<p>Gerbil36 and Gerbil37 geometry routines are included. You’ll need your own simulation MAT file.</p>
+</section>
+<p class="platform">Desktop MATLAB for macOS and Windows.<br>Tested on macOS with MATLAB R2025a. Windows is untested.</p>
+<a class="hash" href="https://github.com/meaud-lab/CochlearVisualization-Downloads/releases/download/v2.0.1/CochlearVisualization.mltbx.sha256">Download SHA-256 checksum</a>
 </main>
 </body>
 </html>
